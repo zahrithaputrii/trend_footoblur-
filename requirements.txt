@@ -1,0 +1,5 @@
+# Hand Gesture Blur App — Dependencies
+# Python 3.10+
+
+opencv-python>=4.8.0
+mediapipe>=0.10.0
